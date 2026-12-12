@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logic Design Studio | FPGA design and verification for space</title>
+  <meta name="description" content="Independent engineering practice for FPGA design and verification in space applications: standard-compliant VHDL IP cores, independent verification and radiation-aware design.">
+  <link rel="canonical" href="https://logicdesignstudio.de/">
+  <meta name="theme-color" content="#0E1A2B">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://logicdesignstudio.de/">
+  <meta property="og:title" content="Logic Design Studio">
+  <meta property="og:description" content="FPGA design and verification for space: from specification to verified IP.">
+  <meta property="og:image" content="https://logicdesignstudio.de/assets/img/social-preview.png">
+  <link rel="preload" href="assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="./"><img src="assets/img/logo-inverse.svg" alt="Logic Design Studio" width="300" height="46"></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#approach">Approach</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#open-source">Open source</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">FPGA design and verification for space</p>
+          <h1>From specification to verified FPGA&nbsp;IP.</h1>
+          <p class="lead">Logic Design Studio is the independent engineering practice of Julian Schneider. I develop
+            and verify VHDL IP cores and FPGA subsystems for spacecraft on-board data handling, with every
+            requirement traced to the applicable standard and covered by a test.</p>
+          <div class="hero-links">
+            <a class="button" href="#contact">Discuss your project</a>
+            <a class="mail" href="mailto:julian.schneider@logicdesignstudio.de">julian.schneider@logicdesignstudio.de</a>
+          </div>
+        </div>
+        <dl class="facts" aria-label="Key facts">
+          <div><dt>Focus</dt><dd>On-board data handling</dd></div>
+          <div><dt>Language</dt><dd>VHDL-2008</dd></div>
+          <div><dt>Verification</dt><dd>VUnit, UVVM, GHDL, QuestaSim</dd></div>
+          <div><dt>Standards</dt><dd>ECSS, CCSDS, MIL&#8209;STD&#8209;1553B</dd></div>
+          <div><dt>Mitigation</dt><dd>TMR, EDAC, safe state machines</dd></div>
+          <div><dt>Targets</dt><dd>AMD, Microchip</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Services</p>
+          <h2>Engineering support for space FPGA projects</h2>
+          <p>From a single interface core to a complete FPGA subsystem: as a fixed-scope work package, as a
+            subcontract within a larger activity, or as part of your design team.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-head">
+              <h3>IP core development</h3>
+              <span class="badge">RTL</span>
+            </div>
+            <p class="card-tagline">VHDL-2008 · vendor-independent</p>
+            <p class="card-summary">Interface and data-processing cores implemented from the standard, with
+              documented clause coverage and a structure that carries over between FPGA families.</p>
+          </article>
+          <article class="card">
+            <div class="card-head">
+              <h3>Verification</h3>
+              <span class="badge">V&amp;V</span>
+            </div>
+            <p class="card-tagline">VUnit · UVVM · GHDL · QuestaSim</p>
+            <p class="card-summary">Independent verification of new or existing RTL: self-checking test benches
+              against reference models, negative tests for every error path, coverage closure and mutation
+              analysis.</p>
+          </article>
+          <article class="card">
+            <div class="card-head">
+              <h3>Radiation-aware design</h3>
+              <span class="badge">SEE</span>
+            </div>
+            <p class="card-tagline">ECSS-E-ST-20-40C · TMR · EDAC</p>
+            <p class="card-summary">Single-event-effect mitigation built into the architecture: EDAC-protected
+              memories, triplicated clock-domain crossings and state machines that recover from any state.</p>
+          </article>
+          <article class="card">
+            <div class="card-head">
+              <h3>Integration and validation</h3>
+              <span class="badge">Lab</span>
+            </div>
+            <p class="card-tagline">AMD · Microchip</p>
+            <p class="card-summary">FPGA top levels, transceiver adaptation and laboratory validation, with the test
+              plans and reports that support each step in technology readiness.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="approach">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Approach</p>
+          <h2>A development flow built for review</h2>
+          <p>The flow follows the FPGA development phases of ECSS-E-ST-20-40C. Each phase closes with documents a
+            reviewer can check, so progress stays visible and the delivered IP comes with its evidence.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <p class="step-num">01</p>
+            <h3>Requirements</h3>
+            <p>Each clause of the applicable standard is mapped to numbered, testable requirements.</p>
+          </li>
+          <li class="step">
+            <p class="step-num">02</p>
+            <h3>Architecture</h3>
+            <p>Block structure, interfaces and the verification plan are agreed before any RTL is written.</p>
+          </li>
+          <li class="step">
+            <p class="step-num">03</p>
+            <h3>Implementation</h3>
+            <p>Readable VHDL-2008 to documented coding rules, linted and checked by synthesis.</p>
+          </li>
+          <li class="step">
+            <p class="step-num">04</p>
+            <h3>Verification</h3>
+            <p>Self-checking benches against independent models; coverage closed or every gap justified.</p>
+          </li>
+          <li class="step">
+            <p class="step-num">05</p>
+            <h3>Delivery</h3>
+            <p>Sources, verification report, traceability matrix and user guide as one reviewed package.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="expertise">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Expertise</p>
+          <h2>Standards and tools</h2>
+        </div>
+        <div class="columns">
+          <div>
+            <h3>Standards</h3>
+            <ul class="kv">
+              <li><span class="k">ECSS-E-ST-50-12C</span><span class="v">SpaceWire</span></li>
+              <li><span class="k">ECSS-E-ST-50-11C</span><span class="v">SpaceFibre</span></li>
+              <li><span class="k">ECSS-E-ST-50-52C</span><span class="v">RMAP</span></li>
+              <li><span class="k">ECSS-E-ST-50-53C</span><span class="v">CCSDS packet transfer over SpaceWire</span></li>
+              <li><span class="k">CCSDS 133.0-B-2</span><span class="v">Space Packet Protocol</span></li>
+              <li><span class="k">CCSDS 123.0-B-2</span><span class="v">Hyperspectral image compression</span></li>
+              <li><span class="k">MIL-STD-1553B</span><span class="v">Command/response data bus</span></li>
+              <li><span class="k">FIPS 197, SP 800-38D</span><span class="v">AES-GCM</span></li>
+              <li><span class="k">ECSS-E-ST-20-40C</span><span class="v">ASIC, FPGA and IP core engineering</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Tools</h3>
+            <ul class="kv">
+              <li><span class="k">VHDL-2008</span><span class="v">Design language</span></li>
+              <li><span class="k">VUnit, UVVM</span><span class="v">Verification frameworks</span></li>
+              <li><span class="k">GHDL, QuestaSim</span><span class="v">Simulation and code coverage</span></li>
+              <li><span class="k">AMD Vivado</span><span class="v">Synthesis and implementation</span></li>
+              <li><span class="k">Microchip Libero SoC</span><span class="v">Synthesis and implementation</span></li>
+              <li><span class="k">Python</span><span class="v">Reference models and test tooling</span></li>
+              <li><span class="k">Git, CI</span><span class="v">Reproducible regressions on every change</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="open-source">
+      <div class="wrap split">
+        <div class="section-head">
+          <p class="eyebrow">Open source</p>
+          <h2>Open Space HDL</h2>
+          <p>I founded and maintain <a href="https://openspacehdl.org">Open Space HDL</a>, a family of open-source
+            VHDL IP cores for spacecraft on-board data handling. The cores are developed with the same flow and
+            published with their complete documentation, so you can review the quality of the work before you
+            commit to an engagement.</p>
+          <p><a class="text-link" href="https://openspacehdl.org">Visit openspacehdl.org &rarr;</a></p>
+        </div>
+        <ul class="proof">
+          <li><strong>Traceable</strong><span>Every requirement mapped to a clause of the standard and to a test.</span></li>
+          <li><strong>Verified</strong><span>Regressions in two simulators; coverage closed or each gap justified.</span></li>
+          <li><strong>Honest status</strong><span>Technology readiness stated per core, from simulation to hardware.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h2>Let&rsquo;s talk about your project.</h2>
+        <p>Send a short description of the scope, the target device and the schedule. I will reply with an
+          initial assessment and a proposal for the next steps.</p>
+        <div class="hero-links">
+          <a class="button" href="mailto:julian.schneider@logicdesignstudio.de">Send an email</a>
+          <a class="mail" href="mailto:julian.schneider@logicdesignstudio.de">julian.schneider@logicdesignstudio.de</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-bar">
+      <span>&copy; 2026 Julian Schneider Logic Design Studio</span>
+      <nav aria-label="Legal"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
